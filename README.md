@@ -61,14 +61,14 @@ I also run cybersecurity awareness and online safety sessions as a facilitator w
 - [Urgent: Cybersecurity Education in Nigerian Schools](https://cioafrica.co/urgent-cybersecurity-education-in-nigerian-schools), CIO Africa, July 2025
 - [How Corporate Access Is Bought and Sold on the Dark Web](https://www.reinventsecurity.org/blog/Initial-Access), Reinvent Security, July 2025
 - [Why Nigeria's Government Must Prioritise Cybersecurity Now](https://cioafrica.co/why-nigerias-government-must-prioritise-cybersecurity-now), CIO Africa, May 2025
-- [Emerging Hacktivist Group: DXPLOIT] (https://sanaholadeji.medium.com/emerging-hacktivist-group-dxploit-4b242c94a4d7), Medium, November 2024
+- [Emerging Hacktivist Group: DXPLOIT](https://sanaholadeji.medium.com/emerging-hacktivist-group-dxploit-4b242c94a4d7), Medium, November 2024
 
 ## 📰 Featured in
 - [From Paper Files to Digital Futures: Why Gombe Should Align with Nigeria's DPI Health Revolution](https://dpi.africa/from-paper-files-to-digital-futures-why-gombe-should-align-with-nigerias-dpi-health-revolution/), DPI Info Hub, April 2026. Quoted on privacy, security and accountability by design in digital public infrastructure.
 
 ## 🎓 Certifications
 
-- **CISSP**, in-view
+- **CISSP**, in-progress
 - **eCTHP**, Certified Threat Hunting Professional, INE, 2026
 - **CTIGA**, Certified Threat Intelligence & Governance Analyst, 2026
 - **CTIA**, Certified Threat Intelligence Analyst, EC-Council, 2023
